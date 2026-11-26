@@ -82,8 +82,8 @@
 	show figure.where(kind: image): set figure(supplement: "Fig")
 
 	// Serif font for title and headings.
-	show title:   set text(font: font-serif)
-	show heading: set text(font: font-serif)
+	show std.title: set text(font: font-serif)
+	show heading:   set text(font: font-serif)
 
 	// Sans-serif font for body text.
 	set text(font: font-sans-serif, size: 12pt)
